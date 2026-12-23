@@ -1,14 +1,16 @@
 :root {
-  --bg: #0f1419;
-  --bg-elev: #181f26;
-  --bg-elev-2: #202830;
-  --border: #2a3540;
-  --fg: #e4e9ee;
-  --fg-muted: #8a96a3;
-  --accent: #34d399;
-  --accent-dark: #0a0f14;
-  --warn: #fbbf24;
-  --error: #f87171;
+  color-scheme: light;
+  --bg: #f6f8fa;
+  --bg-elev: #ffffff;
+  --bg-elev-2: #eef1f4;
+  --border: #d0d7de;
+  --fg: #1f2328;
+  --fg-muted: #59636e;
+  /* Darker emerald than the old dark theme so it passes contrast on white. */
+  --accent: #047857;
+  --accent-dark: #ffffff; /* text drawn on top of --accent / --error */
+  --warn: #b45309;
+  --error: #dc2626;
   --radius: 6px;
 }
 
@@ -462,7 +464,7 @@ code {
 .modal-overlay {
   position: fixed;
   inset: 0;
-  background: rgba(0, 0, 0, 0.65);
+  background: rgba(15, 20, 25, 0.35);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -486,7 +488,7 @@ code {
   height: min(90vh, 800px);
   display: flex;
   flex-direction: column;
-  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55);
+  box-shadow: 0 24px 64px rgba(0, 0, 0, 0.18);
   overflow: hidden;
 }
 
@@ -526,8 +528,8 @@ code {
 
 .modal-log {
   flex: 1;
-  background: #0a0f14;
-  color: #c5d2dc;
+  background: var(--bg);
+  color: var(--fg);
   font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
   font-size: 0.85rem;
   line-height: 1.5;
